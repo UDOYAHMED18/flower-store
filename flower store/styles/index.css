@@ -1,0 +1,397 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.noto-serif-font {
+  font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+.inter-normal{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* shared styles */
+body{
+    background-color: #f6f8ff;
+}
+
+.display-flex{
+    display: flex;
+}
+.text-gray{
+    color: #252432;
+}
+.text-light-gray{
+    color: #8987A1;
+}
+.text-black{
+    color: #000000;
+}
+.text-primary{
+    color: #E95A08;
+}
+
+/* header styles */
+.header{
+    margin: 0 auto;
+}
+/* navbar related styles */
+.navbar{
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.nav-item{
+    list-style: none;
+   margin-right: 48px;
+}
+.nav-link{
+    text-decoration: none;
+    font-weight: 500;
+    
+}
+.navbar, .banner{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+/* banner related styles */
+.banner{
+    display: flex;
+    max-width: 990px;
+    margin: 0 auto;
+    padding: 106px;
+    justify-content: space-around;
+}
+.banner-title{
+    font-weight: 570;
+    
+}
+.banner-content{
+    padding-top: 162px;
+}
+/* plant section */
+.plants-section{
+      padding: 3rem 0;
+      text-align:center;
+      max-width: 990px;
+      margin: 0 auto;
+      /* padding: 106px; */
+    }
+
+.cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+      
+    }
+
+.card {
+      border: 1px solid #ddd;
+      padding: 1rem;
+      border-radius: 6px;
+    }
+
+.card img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+    }
+.btn-primary{
+    background-color: #E95A08;
+    border: 1px solid;
+    padding: 1rem;
+    border-radius: 6px;
+    color: white;
+}
+/* plant lover section */
+.plant-lover {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      /* padding: 3rem 0; */
+      max-width: 990px;
+      margin: 0 auto;
+      padding: 106px;
+    }
+
+.plant-lover img {
+      max-width: 500px;
+      border-radius: 8px;
+    }
+    /* latest deal section */
+.latest-deals {
+  text-align: center;
+  max-width: 990px;
+  margin: 0 auto;
+  padding: 106px;
+}
+
+.latest-deals h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.deals-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.left-deals {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  min-width: 280px;
+ 
+}
+
+.right-deal {
+  flex: 2;
+  min-width: 280px;
+}
+
+.deal-box {
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  color: white;
+  overflow: hidden;
+}
+
+.deal-text h3 {
+    text-align: center;
+  margin: 0 0 5px;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.deal-text a {
+  text-align: center;
+  color: white;
+  text-decoration: underline;
+  font-weight: 600;
+}
+/* join section */
+.subscribe-section {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+ 
+}
+.subscribe-overlay {
+  background-image: url('assets/news-letter-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  padding: 80px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.subscribe-section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+/* footer section */
+.footer {
+  background-color:#f6f8ff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 990px;
+  padding: 106px;
+}
+
+.footer-left {
+  flex: 1 1 250px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.logo-img {
+  height: 32px;
+}
+.description{
+    color: #8987A1;
+}
+.footer-links {
+  display: flex;
+  flex: 2 1 300px;
+  gap: 40px;
+}
+
+.link-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.link-column a {
+  color: #8987A1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+@media screen and (max-width: 576px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-links {
+    display: none; 
+  }
+
+  .nav-links-mobile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Banner */
+  .banner {
+    flex-direction: column;
+    text-align: left;
+    padding: 20px;
+  }
+
+  .banner img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  /* Cards (Plant Section) */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 3rem 0;
+  }
+
+  .card {
+    padding: 10px;
+    text-align: center;
+  }
+
+  /* Plant Lover Section */
+  .plant-lover {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 16px;
+  }
+
+  .plant-lover img {
+    width: 100%;
+    height: auto;
+  }
+
+  .plant-lover ul {
+    padding-left: 18px;
+  }
+/* Latest Deals Section */
+  .deals-container {
+    flex-direction: column;
+  }
+
+  .left-deals, .right-deal {
+    width: 100%;
+  }
+
+  .deal-box {
+    background-size: cover;
+    background-position: center;
+    min-height: 180px;
+  }
+
+  /* Subscribe Section */
+  .subscribe-overlay {
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 30px 16px;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .subscribe-form input,
+  .subscribe-form button {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    /* gap: 30px; */
+  }
+
+  .footer-links {
+    flex-direction: column;
+    /* gap: 16px; */
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
